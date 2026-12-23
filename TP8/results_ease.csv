@@ -1,0 +1,2 @@
+tag,model,split,lambda,R@10,NDCG@10,R@20,NDCG@20,HR@10_s100,avg_pop,coverage,pct_popular,dGAP_N,dGAP_D,dGAP_B,R@20_tail
+ease,ease,llo,300,0.0972,0.0476,0.1642,0.0644,0.6882,0.2314,0.3748,0.9539,0.5938,0.504,0.3558,0.0383
